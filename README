@@ -1,0 +1,39 @@
+#  Spatial Tracking Web Application (NASA API)
+
+## Overview
+A full-stack web application that tracks and visualizes real-time solar system data using the Le Systeme Solaire API.  
+Backend built with Flask, frontend with HTML, CSS, and JavaScript. Designed for interactive exploration of planetary and celestial body data.
+
+---
+
+## Features
+- Fetches real-time data from [Le Systeme Solaire API](https://api.le-systeme-solaire.net/)  
+- CORS-enabled Flask backend for frontend integration  
+- Interactive frontend dashboard displaying planets, moons, and other celestial bodies  
+- End-to-end full-stack architecture: API → Backend → Frontend  
+
+---
+
+---
+
+## Tech Stack
+- Backend: Python, Flask  
+- HTTP Requests: requests library  
+- CORS handling: flask_cors  
+- Frontend: HTML, CSS, JavaScript  
+- API: [Le Systeme Solaire API](https://api.le-systeme-solaire.net/)  
+
+---
+
+## How to Run
+
+1- **Clone the repository**
+```bash
+git clone <https://github.com/nebachmanar-lab/Spatial-Tracking-Web-Application-NASA-API-Integration-/>
+cd NASA-SPACE-EXPLORER
+
+2- Install Python dependencies
+pip install -r requirements.txt
+
+3- Run the Flask server
+python app.py
