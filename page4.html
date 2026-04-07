@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar System Explorer</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="light-mode">
+
+<!-- Navbar (same style as other pages) -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">NASA Explorer</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li><a class="nav-link" href="index.html">Home</a></li>
+                <li><a class="nav-link" href="gallery.html">Gallery</a></li>
+                <li><a class="nav-link" href="asteroids.html">Asteroids</a></li>
+                <li><a class="nav-link active" href="page4.html">Solar System</a></li>
+            </ul>
+
+            <button class="btn btn-outline-light ms-3" id="darkModeBtn">Dark / Light</button>
+        </div>
+    </div>
+</nav>
+
+<header class="hero d-flex align-items-center justify-content-center text-center text-light py-5" style="margin-top:60px;">
+    <div class="hero-content">
+        <h1 class="mb-4 display-4 fw-bold">Solar System Explorer</h1>
+        <p class="lead fs-5">Planets, moons, and other celestial bodies at a glance</p>
+    </div>
+</header>
+
+<section class="container my-5">
+    <div class="row" id="bodies-container"></div>
+</section>
+
+<footer class="text-center py-3 text-light">
+    <p class="mb-0">NASA Solar System Explorer — Student Project</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Main JS -->
+<script src="js/main.js"></script>
+</body>
+</html>

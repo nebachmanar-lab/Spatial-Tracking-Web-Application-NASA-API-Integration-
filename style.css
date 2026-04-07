@@ -1,0 +1,107 @@
+/* --- Global Styles: Background and Spacing --- */
+
+body {
+    /* Set the background image for the entire page */
+    background: url("background.jpg") center center fixed;
+    background-size: cover;
+    color: white; /* Default text color should be light for a space theme */
+    padding-top: 56px; /* Space for the fixed navbar */
+    min-height: 100vh; /* Ensure body takes full height for background coverage */
+    position: relative; /* Needed for absolute footer */
+}
+
+/* --- Dark Mode/Theme Styles --- */
+body.dark-mode {
+    color: white; 
+}
+
+/* NAVBAR & FOOTER - Dark, semi-transparent, and blurred */
+.navbar, footer {
+    background-color: rgba(0, 0, 0, 0.85) !important; 
+    backdrop-filter: blur(5px); 
+    -webkit-backdrop-filter: blur(5px); 
+}
+
+/* Fix footer positioning */
+footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    /* Add padding bottom to account for potential scrolling content */
+    padding-bottom: 1rem !important; 
+}
+
+/* --- Reusable Content Boxes --- */
+
+/* Hero Content Box (Homepage) */
+.hero-content {
+    background-color: rgba(0, 0, 0, 0.65); /* Semi-transparent black background */
+    padding: 3rem 4rem;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+    max-width: 800px;
+}
+
+/* Main Content Box (Gallery & Missions Pages) */
+.main-content-box {
+    background-color: rgba(18, 18, 18, 0.9); /* Slightly less transparent than hero for dense content */
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.9);
+    margin-bottom: 7rem; /* Ensure space above the fixed footer */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* --- Component Styling --- */
+
+/* NASA-themed primary button */
+.btn-primary {
+    background-color: #0b3d91; /* NASA blue */
+    border-color: #0b3d91;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #1769aa;
+    border-color: #1769aa;
+    transform: translateY(-2px); 
+}
+
+/* Form Controls (Search/Select) */
+.form-control, .form-select {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+}
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* Image Hover Animation */
+img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.03); /* Slightly reduced scale for gallery grids */
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+}
+
+/* Chart Container styling */
+.chart-container {
+    background-color: #000; /* Pure black for chart background */
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: #111;
+    padding: 15px;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+    border: 1px solid #333;
+}
